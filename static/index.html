@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cookup - Ingredient Recipe Chat</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Cookup</h1>
+      <p class="subtitle">Enter ingredients and get recipe suggestions, then keep chatting.</p>
+
+      <section class="panel" id="start-panel">
+        <label for="ingredients">Ingredients (comma separated)</label>
+        <textarea
+          id="ingredients"
+          rows="3"
+          placeholder="egg, tomato, onion, rice"
+        ></textarea>
+        <button id="start-btn">Suggest recipes</button>
+      </section>
+
+      <section class="panel hidden" id="chat-panel">
+        <div id="messages" class="messages"></div>
+
+        <div class="chat-input-row">
+          <input id="chat-input" type="text" placeholder="Ask follow-up (e.g., can it be spicy?)" />
+          <button id="send-btn">Send</button>
+        </div>
+      </section>
+
+      <p id="status" class="status"></p>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
